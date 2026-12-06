@@ -18,18 +18,18 @@
       }
     ]
   },
-  "links": [
-    {
-      "title": "爱发电",
-      "url": "https://afdian.com/a/play3",
-      "icon": "chat-circle"
-    }
-  ],
+  "links": [],
   "downloads": {
     "xmb9p": {
       "version": "1.0.0",
-      "file_name": "downloads/指尖射爆.bin",
-      "versionCode": 65536
+      "file_name": "downloads/指尖.bin",
+      "versionCode": 65536,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "修复无法注册问题"
+        }
+      ]
     }
   },
   "ext": {}
